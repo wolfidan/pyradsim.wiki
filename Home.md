@@ -159,8 +159,6 @@ This type of sensitivity analysis is much faster but does not take into account 
 
 **parallel**
 
-NOT REALLY IMPLEMENTED YET !!
-
 In this case,  all parameters will be canged in parallel. For example if as befire the key %sens is defined for both the aspect-ratio model and the temperature, all possible combinations of temperature and aspect-ratio model will be tested. This would give a total of 10 x 20 = 200 simulations.
 
 This type of sensitivity analysis is much slower but does ake into account interactions between parameters.
